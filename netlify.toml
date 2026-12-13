@@ -1,0 +1,55 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Sign-in and subscription checks (/api/account, /api/checkout, /api/portal).
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# The service worker must always be re-checked so installed apps pick up new releases.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Built files have content hashes in their names, so they can be cached forever.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Short addresses for the policy pages (handy for Stripe's public business settings).
+[[redirects]]
+  from = "/terms"
+  to = "/legal/terms.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/legal/privacy.html"
+  status = 301
+
+[[redirects]]
+  from = "/refunds"
+  to = "/legal/refunds.html"
+  status = 301
