@@ -10,13 +10,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/venkatsatish-byte/Dynoword.git"
+    "url": "git+https://github.com/venkatsatish-byte/templara.git"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/venkatsatish-byte/Dynoword/issues"
+    "url": "https://github.com/venkatsatish-byte/templara/issues"
   },
-  "homepage": "https://github.com/venkatsatish-byte/Dynoword#readme",
+  "homepage": "https://github.com/venkatsatish-byte/templara#readme",
   "dependencies": {
     "@netlify/blobs": "^11.1.4",
     "@tiptap/core": "^3.30.6",

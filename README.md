@@ -163,9 +163,8 @@ Templara is deployed as its own [Netlify](https://www.netlify.com) site, separat
 `netlify.toml` (build command `npm run build`, publish directory `dist`).
 
 To set it up: sign in to Netlify with GitHub → **Add new site → Import an existing project** → pick this
-repository → set **Branch to deploy** to `templara` (or `main`, once Templara moves to its own repository) →
-name the site, e.g. `templara`, so it is served at https://templara.netlify.app/. Every push to that branch
-redeploys automatically, and installed copies of the app update the next time they open online.
+repository (`venkatsatish-byte/templara`, branch `main`) → name the site, e.g. `templara`, so it is served at
+https://templara.netlify.app/. Every push to `main` redeploys automatically, and installed copies of the app update the next time they open online.
 
 ## Free trial and subscription ($5/month)
 
